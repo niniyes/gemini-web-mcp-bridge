@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Gemini Web MCP Image Receiver</title>
+  <style>
+    body { width: 330px; margin: 18px; font: 13px/1.6 system-ui, -apple-system, sans-serif; color: #182128; }
+    h1 { font-size: 16px; margin: 0 0 10px; }
+    label { display: block; font-size: 12px; color: #475569; margin-bottom: 4px; }
+    .row { display: flex; gap: 6px; margin-bottom: 10px; }
+    input[type="url"] { flex: 1; padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 12px; }
+    code { display: inline-block; font-size: 14px; user-select: all; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+    button { padding: 6px 10px; margin: 4px 4px 0 0; cursor: pointer; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; }
+    button:hover:not(:disabled) { background: #f8fafc; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    p { margin: 8px 0; }
+    #status { border-left: 3px solid #227963; padding-left: 10px; background: #f8fafc; padding: 6px 10px; border-radius: 0 6px 6px 0; }
+    .hint { font-size: 12px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <h1>Gemini 生图接单 (MCP Receiver)</h1>
+  <p id="status" role="status">读取中…</p>
+
+  <label for="bridgeUrl">Cloudflare Worker 地址 (Bridge URL)</label>
+  <div class="row">
+    <input id="bridgeUrl" type="url" placeholder="https://your-worker.workers.dev" />
+    <button id="saveUrl" type="button">保存</button>
+  </div>
+
+  <p>在 Grok Bot 私聊发送下方配对口令，即可让当前浏览器接单：</p>
+  <p><code id="code"></code></p>
+  <div>
+    <button id="copy" type="button">复制配对口令</button>
+    <button id="start" type="button">开始接单</button>
+    <button id="stop" type="button">暂停</button>
+    <button id="unpair" type="button">解除绑定</button>
+  </div>
+  <p class="hint">保持 Chrome 运行并登录 Gemini。仅由扩展新建的专用工作标签页会处理生图任务。</p>
+  <script src="panel.js"></script>
+</body>
+</html>

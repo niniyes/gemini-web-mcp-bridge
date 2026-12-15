@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Web MCP Image Receiver",
+  "description": "Receive image generation jobs from your self-hosted MCP bridge in a dedicated Gemini web tab and return results automatically.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "alarms",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://gemini.google.com/*",
+    "https://*.googleusercontent.com/*",
+    "https://*.workers.dev/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "panel.html",
+    "default_title": "Gemini Web MCP Image Receiver"
+  }
+}

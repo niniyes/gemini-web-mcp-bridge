@@ -1,0 +1,13 @@
+{
+  "name": "gemini-web-mcp-bridge-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker for bidirectional MCP + OAuth 2.1 + image bridge between Gemini Web and Grok Bot",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
