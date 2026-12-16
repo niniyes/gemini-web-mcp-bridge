@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="assets/banner.png" alt="Gemini Web MCP Bridge" width="100%" />
+</p>
+
 # Gemini Web MCP Bridge
 
 **把已登录的 Gemini 网页版变成「零额外 API 费用」的 MCP 生图与跨平台 AI 互通引擎**

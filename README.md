@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="assets/banner.png" alt="Gemini Web MCP Bridge" width="100%" />
+</p>
+
 # Gemini Web MCP Bridge
 
 **Turn your logged-in Gemini Web session into a zero-API-cost, MCP-powered image generation & cross-AI messaging engine.**
